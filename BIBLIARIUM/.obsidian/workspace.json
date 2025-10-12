@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Сети.md",
-                "mode": "preview",
+                "file": "Микросервисная архитектура.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Сети"
+              "title": "Микросервисная архитектура"
             }
           },
           {
@@ -91,7 +91,8 @@
               "title": "Массивы"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -149,7 +150,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "6feed299b1b50fd1",
@@ -240,14 +242,16 @@
       "bases:Create new base": false
     }
   },
-  "active": "fff79fb830f955c0",
+  "active": "a7674698c5b76ca0",
   "lastOpenFiles": [
-    "Golang.md",
-    "Структуры Go.md",
-    "Переменные Go.md",
+    "System Design.md",
+    "Микросервисная архитектура.md",
     "IT.md",
-    "HTTP.md",
     "Сети.md",
+    "Структуры Go.md",
+    "Golang.md",
+    "Переменные Go.md",
+    "HTTP.md",
     "Структуры данных.md",
     "Алгоритмы и структуры данных.md",
     "Алгоритмы поиска.md",
@@ -267,8 +271,6 @@
     "Циклы Go.md",
     "DWH.md",
     "SQL.md",
-    "System Design.md",
-    "Термины Docker.md",
     "Pasted image 20251011114407.png",
     "Pasted image 20251010125514.png",
     "Pasted image 20251010125213.png",
