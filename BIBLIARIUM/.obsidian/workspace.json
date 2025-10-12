@@ -13,30 +13,85 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Теория к собеседованиям DWH.md",
+                "file": "Структуры Go.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Теория к собеседованиям DWH"
+              "title": "Структуры Go"
             }
           },
           {
-            "id": "f74d47f8eb6a496a",
+            "id": "a7674698c5b76ca0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Введение Kafka.md",
+                "file": "Сети.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Сети"
+            }
+          },
+          {
+            "id": "cd02746f6af2d6bf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Команды Git.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Введение Kafka"
+              "title": "Команды Git"
+            }
+          },
+          {
+            "id": "f9fd268c9cb14bfb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Команды Docker.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Команды Docker"
+            }
+          },
+          {
+            "id": "f942cf0a78a06ee7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Структуры данных.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Структуры данных"
+            }
+          },
+          {
+            "id": "e08a37519391bae7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Массивы.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Массивы"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -76,7 +131,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Поиск"
+              "title": "Search"
             }
           },
           {
@@ -90,7 +145,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -185,45 +240,45 @@
       "bases:Create new base": false
     }
   },
-  "active": "f74d47f8eb6a496a",
+  "active": "fff79fb830f955c0",
   "lastOpenFiles": [
-    "Kafka.md",
+    "Golang.md",
+    "Структуры Go.md",
+    "Переменные Go.md",
     "IT.md",
-    "Теория к собеседованиям DWH.md",
-    "Материалы по Docker.md",
-    "DWH.md",
-    "Архитектура DWH хранилища.md",
-    "Типы данных Go.md",
-    "Goleng.md",
-    "Преимущества Go и история языка.md",
-    "Pasted image 20250930105605.png",
-    "range Python.md",
-    "Redis.md",
-    "Docker.md",
-    "Введение Docker.md",
-    "Pasted image 20250928193323.png",
-    "Pasted image 20250928192427.png",
-    "Термины Docker.md",
+    "HTTP.md",
+    "Сети.md",
+    "Структуры данных.md",
+    "Алгоритмы и структуры данных.md",
+    "Алгоритмы поиска.md",
+    "Массивы.md",
+    "Оценка сложности Big O.md",
+    "Docker compose file.md",
     "Команды Docker.md",
-    "Docker Volumes.md",
-    "for Python.md",
-    "Циклы Python.md",
-    "Python.md",
-    "Темы для повторения.md",
-    "Кэширование.md",
-    "Zabbix.md",
-    "Grafana.md",
-    "Prometheus.md",
-    "Logging.md",
-    "Rabit MQ.md",
-    "Pasted image 20250925225132.png",
-    "Pasted image 20250925223358.png",
-    "Pasted image 20250923223922.png",
+    "Docker.md",
+    "Docker file.md",
+    "Команды Git.md",
+    "Git.md",
+    "REST.md",
+    "Форматы передачи данных.md",
+    "Pasted image 20251011115028.png",
+    "Теория к собеседованиям DWH.md",
+    "Kafka.md",
+    "Циклы Go.md",
+    "DWH.md",
+    "SQL.md",
+    "System Design.md",
+    "Термины Docker.md",
+    "Pasted image 20251011114407.png",
+    "Pasted image 20251010125514.png",
+    "Pasted image 20251010125213.png",
+    "Pasted image 20251010125009.png",
+    "Pasted image 20251010004445.png",
+    "Pasted image 20251010004108.png",
+    "Pasted image 20251009144830.png",
+    "Pasted image 20251008144250.png",
+    "Pasted image 20251008141815.png",
     "Untitled.canvas",
-    "Pasted image 20250821101708.png",
-    "Pasted image 20250821013729.png",
-    "Pasted image 20250821000208.png",
-    "Pasted image 20250820174449.png",
     "Untitled.base",
     "Untitled",
     "Untitled 2.canvas",

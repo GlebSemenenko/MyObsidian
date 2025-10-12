@@ -3,24 +3,27 @@
 ### Мои специальности
 
 1. [[DWH]]
-2. [[Goleng]]
+2. [[Golang]]
 3. [[Java]]
 
 ### Мой Стек
 
 1. [[Python]]
 2. [[Java]]
-3. [[Goleng]]
-4. [[Алгоритмы и структуры данных]]
-5. [[Message Brockers]] ([[Kafka]],[[Rabit MQ]])
-6. [[Docker]]
-7. [[K8]]
-8. [[Linux]]
-9. [[Git]]
-10. [[DB]] ([[Postgres]],[[Grenplum]], [[SQL]], [[ClickHouse]],[[Redis]])
-11. [[System Design]]
-12. [[Logging]]([[Prometheus]],[[Grafana]],[[Zabbix]])
-13. [[ETL]]([[Airflow]])
+3. [[Golang]]
+4. [[SQL]]
+5. [[Сети]]
+6. [[Алгоритмы и структуры данных]]
+7. [[Паттерны программирования]]
+8. [[Message Brockers]] ([[Kafka]],[[Rabit MQ]])
+9. [[Docker]]
+10. [[K8]]
+11. [[Операционные системы]] ([[Linux]],[[Windows]])
+12. [[Git]]
+13. [[DB]] ([[Postgres]],[[Grenplum]], [[ClickHouse]],[[Redis]])
+14. [[System Design]]
+15. [[Logging]]([[Prometheus]],[[Grafana]],[[Zabbix]])
+16. [[ETL]]([[Airflow]])
 
-13. [[Ресурсы]]
-14. [[Темы для повторения]]
+17. [[Ресурсы]]
+18. [[Темы для повторения]]

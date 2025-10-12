@@ -1,14 +1,8 @@
 1. **go run**
 ``` go
-go run main.go -- запускает файл go
-```
-
-2. **go build**
-``` go
+go // покажет все команды и их описпние
+go run main.go // запускает файл go
+go run . // запускает все файлы go в директории
 go build -o myapp main.go
-```
-
-
-``` go
 go mod init
 ```
