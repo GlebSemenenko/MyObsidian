@@ -1,1 +1,2 @@
 [[Go рутины]]
+[[Concurency & Paralelism]]

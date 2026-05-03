@@ -1,2 +1,2 @@
 [[if Go]]
-[[swit Go]]
+[[swith Go]]

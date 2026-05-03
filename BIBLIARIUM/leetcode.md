@@ -1,0 +1,2 @@
+[[Паттерны leetcode]]
+[[Задачи leetcode]]
