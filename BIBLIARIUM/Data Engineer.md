@@ -1,10 +1,10 @@
 1. [[SQL]]
-2. [[DWH]] 
-3. [[System Design]]
-4. [[Python]]
-5. [[Greenplum]]
-6. [[Kafka]]
-7. Iceberg
-8. Spark PySpark
-9. S3
-10. Docker 
+2. [[DWH]] + [[System Design]]
+3. [[Python]] + [[Airflow]] + [[Алгоритмы и структуры данных]] 
+4. [[Greenplum]]
+5. [[Kafka]]
+6. [[Iceberg]]
+7. [[Spark]] + [[PySpark]]
+8. [[S3]]
+9. [[Docker]] 
+10. [[Визуализация данных]]
