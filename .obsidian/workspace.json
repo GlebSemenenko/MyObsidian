@@ -1,0 +1,319 @@
+{
+  "main": {
+    "id": "0e96d26fd4f004bf",
+    "type": "split",
+    "children": [
+      {
+        "id": "9c632b963b818fb7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b31028d98e1fbc52",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Функция потерь.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Функция потерь"
+            }
+          },
+          {
+            "id": "d1d38d3602b7d609",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TaskNotes/Start Here.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Start Here"
+            }
+          },
+          {
+            "id": "34a419c696def8e3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Без названия.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Без названия"
+            }
+          },
+          {
+            "id": "ef27714c519a7b6c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "BIBLIARIUM/Теория к собеседованиям DWH.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Теория к собеседованиям DWH"
+            }
+          },
+          {
+            "id": "454f695c672915c8",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Новая вкладка"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "914f4c072ffa752a",
+    "type": "split",
+    "children": [
+      {
+        "id": "b0b61d1a6dcc9daa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "99d475080908a32d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "44936f37777f16d9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "8a479cfbed6cbc95",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "80fd4052b080fb46",
+    "type": "split",
+    "children": [
+      {
+        "id": "ac9d7324ee11b1b9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1d99f8e6484cea91",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Без названия.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки"
+            }
+          },
+          {
+            "id": "d6ce3e801e9dd318",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "BIBLIARIUM/Python.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из Python"
+            }
+          },
+          {
+            "id": "f2bdb3f5e5f34610",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "8206a39be82ed98d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "5226e14ab0676b52",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "BIBLIARIUM/Python.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Python"
+            }
+          },
+          {
+            "id": "5e63016293aa0bde",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "27abcd8cfb02d7ec",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-agent-chat-view",
+              "state": {},
+              "icon": "copilot-agent",
+              "title": "Copilot Agent"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 590.125
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false,
+      "obsidian-excalidraw-plugin:Создать новый чертеж": false,
+      "obsidian-git:Open Git source control": false,
+      "copilot:Open Copilot Agent Chat": false,
+      "tasknotes:Открыть представление мини-календаря": false,
+      "tasknotes:Открыть представление календаря": false,
+      "tasknotes:Открыть представление задач": false,
+      "tasknotes:Открыть представление планов": false,
+      "tasknotes:Открыть доску канбан": false,
+      "tasknotes:Открыть таймер помодоро": false,
+      "tasknotes:Открыть статистику помодоро": false,
+      "tasknotes:Создать новую задачу": false
+    }
+  },
+  "active": "454f695c672915c8",
+  "lastOpenFiles": [
+    "BIBLIARIUM/Теория к собеседованиям DWH.md",
+    "Без названия.md",
+    "BIBLIARIUM/DWH.md",
+    "BIBLIARIUM/IT.md",
+    "Собеседование Python.md",
+    "Без названия.base",
+    "Функция потерь.md",
+    "Вопросы к собеседованиям.md",
+    "TaskNotes/Start Here.md",
+    "TaskNotes/Views/kanban-default.base",
+    "TaskNotes/Views/calendar-default.base",
+    "TaskNotes/Views/mini-calendar-default.base",
+    "TaskNotes/Tasks/Встреча по инцидентам RSHB.md",
+    "TaskNotes/Tasks",
+    "TaskNotes/Views/relationships.base",
+    "TaskNotes/Views/pomodoro-stats.base",
+    "TaskNotes/Views/agenda-default.base",
+    "TaskNotes/Views/tasks-default.base",
+    "TaskNotes/Views",
+    "ML/ML.md",
+    "Регрессия.md",
+    "2026-10-11.md",
+    "Без названия 6.canvas",
+    "Без названия 5.canvas",
+    "ML Pipeline.md",
+    "ml pipeline image.jpeg",
+    "BIBLIARIUM/344 leetcode.md",
+    "BIBLIARIUM/Алгоритмы.md",
+    "BIBLIARIUM/Алгоритмы и структуры данных.md",
+    "BIBLIARIUM/Введение в микросервисы.md",
+    "BIBLIARIUM/Docker.md",
+    "BIBLIARIUM/Data Engineer.md",
+    "Excalidraw/Drawing 2026-06-27 19.22.06.excalidraw.md",
+    "Excalidraw/Drawing 2026-08-25 22.00.42.excalidraw.md",
+    "BIBLIARIUM/SQL.md",
+    "BIBLIARIUM/Паттерны программирования.md",
+    "BIBLIARIUM/Математика.md",
+    "BIBLIARIUM/Computer Science.md",
+    "Без названия 3.canvas",
+    "Без названия 4.canvas",
+    "Без названия 2.canvas",
+    "Без названия 1.canvas",
+    "Без названия.canvas"
+  ]
+}

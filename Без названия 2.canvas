@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"83dc17eb72581c73","x":-125,"y":-30,"width":250,"height":60,"type":"text","text":""},
+		{"id":"95c43f6272d07865","x":-125,"y":-30,"width":250,"height":60,"type":"text","text":""},
+		{"id":"1d69eef00190bc8f","x":-125,"y":-80,"width":250,"height":110,"type":"text","text":"postgres "},
+		{"id":"7a6bb72154f68794","x":-125,"y":-30,"width":250,"height":60,"type":"text","text":""},
+		{"id":"7de410fbcc01201f","x":-125,"y":-30,"width":250,"height":60,"type":"text","text":""},
+		{"id":"13a69125c3343551","x":-125,"y":-30,"width":250,"height":60,"type":"text","text":""}
+	],
+	"edges":[]
+}

@@ -64,6 +64,7 @@ SELECT schema_name FROM information_schema.schemata; -- посмотреть с�
 
 --- 
 ## 5) Constrains
+
 - **PRIMARY KEY** = **UNIQUE** + **NOT NULL**
 Уникальный идентификатор для каждой записи в таблице
 - **FOREIGN KEY** нужен для связи 2 таблиц. может быть NULL.
@@ -472,7 +473,7 @@ SELF JOIN
 Union All - сохраняет дубликаты.
 
 ---
-## 25)  NoSQl 
+## 25)  No SQL 
 **Виды no SQL бд:**
 1) **Документно-ориентированные - MongoDB (Json помойка)
 2) **Графовые базы данных** -  Neo4j (не встречаются)

@@ -1,32 +1,35 @@
 
 ### Мои специальности
+1. [[ML]]
+2. [[Data Engineer]] 
+3. [[DWH]]
+4. [[Golang]]
+5. [[Java]]
 
-1. [[Data Engineer]] 
-2. [[DWH]]
-3. [[Golang]]
-4. [[Java]]
+[[Вопросы к собеседованиям]]
 
 ---
 ### Мой Стек
 
 1. [[Computer Science]]
-2. [[Python]]
-3. [[Java]]
-4. [[Golang]]
-5. [[SQL]]
-6. [[Сети]]
-7. [[Алгоритмы и структуры данных]]
-8. [[Паттерны программирования]]
-9. [[Message Brockers]] ([[Kafka]],[[Rabit MQ]])
-10. [[Docker]]
-11. [[K8]]
-12. [[Операционные системы]] ([[Linux]],[[Windows]])
-13. [[Git]] / [[Gitlab]]
-14. [[DB]] ([[Postgres]],[[Grenplum]],[[ClickHouse]])
-15. [[Кэширование]] ([[Redis]])
-16. [[System Design]]
-17. [[Логирование]] и [[Мониторинг]] ([[Prometheus]],[[Grafana]],[[Zabbix]])
-18. [[ETL]]([[Airflow]])
+2. [[Математика]]
+3. [[Python]]
+4. [[Java]]
+5. [[Golang]]
+6. [[SQL]]
+7. [[Сети]]
+8. [[Алгоритмы и структуры данных]]
+9. [[Паттерны программирования]]
+10. [[Message Brockers]] ([[Kafka]],[[Rabit MQ]])
+11. [[Docker]]
+12. [[K8]]
+13. [[Операционные системы]] ([[Linux]], [[Windows]])
+14. [[Git]] / [[Gitlab]]
+15. [[DB]] ([[Postgres]],[[Grenplum]],[[ClickHouse]])
+16. [[Кэширование]] ([[Redis]])
+17. [[System Design]]
+18. [[Логирование]] и [[Мониторинг]] ([[Prometheus]],[[Grafana]],[[Zabbix]])
+19. [[ETL]]([[Airflow]])
 
 ---
 
