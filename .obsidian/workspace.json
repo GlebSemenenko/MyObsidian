@@ -8,45 +8,40 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b31028d98e1fbc52",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Функция потерь.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Функция потерь"
-            }
-          },
-          {
-            "id": "d1d38d3602b7d609",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TaskNotes/Start Here.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Start Here"
-            }
-          },
-          {
             "id": "34a419c696def8e3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Без названия.md",
+                "file": "BIBLIARIUM/IT.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Без названия"
+              "title": "IT"
+            }
+          },
+          {
+            "id": "34cf513bada929a4",
+            "type": "leaf",
+            "state": {
+              "type": "tasknotes-pomodoro-stats-view",
+              "state": {},
+              "icon": "bar-chart",
+              "title": "Статистика помодоро"
+            }
+          },
+          {
+            "id": "e5036da18307573c",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "TaskNotes/Views/kanban-default.base",
+                "viewName": "Kanban Board"
+              },
+              "icon": "tasknotes-simple",
+              "title": "kanban-default"
             }
           },
           {
@@ -67,14 +62,18 @@
             "id": "454f695c672915c8",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "BIBLIARIUM/Теория к собеседованиям DWH.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Новая вкладка"
+              "title": "Теория к собеседованиям DWH"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -169,12 +168,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "BIBLIARIUM/Python.md",
+                "file": "Собеседование Python.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Исходящие ссылки из Python"
+              "title": "Исходящие ссылки"
             }
           },
           {
@@ -246,7 +245,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 590.125
+    "width": 392.23046875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -270,19 +269,27 @@
       "tasknotes:Создать новую задачу": false
     }
   },
-  "active": "454f695c672915c8",
+  "active": "e5036da18307573c",
   "lastOpenFiles": [
+    "BIBLIARIUM/IT.md",
     "BIBLIARIUM/Теория к собеседованиям DWH.md",
+    "Вопросы к собеседованиям.md",
+    "BIBLIARIUM/Python.md",
+    "BIBLIARIUM/Data Engineer.md",
+    "BIBLIARIUM/Вопросы к собеседованиям Python.md",
     "Без названия.md",
     "BIBLIARIUM/DWH.md",
-    "BIBLIARIUM/IT.md",
+    "BIBLIARIUM/SQL.md",
+    "BIBLIARIUM/Архитектура DWH хранилища.md",
     "Собеседование Python.md",
-    "Без названия.base",
     "Функция потерь.md",
-    "Вопросы к собеседованиям.md",
     "TaskNotes/Start Here.md",
     "TaskNotes/Views/kanban-default.base",
+    "Без названия 8.canvas",
     "TaskNotes/Views/calendar-default.base",
+    "Excalidraw/Drawing 2026-10-20 20.33.36.excalidraw.md",
+    "Без названия 7.canvas",
+    "Без названия.base",
     "TaskNotes/Views/mini-calendar-default.base",
     "TaskNotes/Tasks/Встреча по инцидентам RSHB.md",
     "TaskNotes/Tasks",
@@ -303,13 +310,8 @@
     "BIBLIARIUM/Алгоритмы и структуры данных.md",
     "BIBLIARIUM/Введение в микросервисы.md",
     "BIBLIARIUM/Docker.md",
-    "BIBLIARIUM/Data Engineer.md",
     "Excalidraw/Drawing 2026-06-27 19.22.06.excalidraw.md",
     "Excalidraw/Drawing 2026-08-25 22.00.42.excalidraw.md",
-    "BIBLIARIUM/SQL.md",
-    "BIBLIARIUM/Паттерны программирования.md",
-    "BIBLIARIUM/Математика.md",
-    "BIBLIARIUM/Computer Science.md",
     "Без названия 3.canvas",
     "Без названия 4.canvas",
     "Без названия 2.canvas",
