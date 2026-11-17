@@ -8,31 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "34a419c696def8e3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "BIBLIARIUM/IT.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "IT"
-            }
-          },
-          {
-            "id": "34cf513bada929a4",
-            "type": "leaf",
-            "state": {
-              "type": "tasknotes-pomodoro-stats-view",
-              "state": {},
-              "icon": "bar-chart",
-              "title": "Статистика помодоро"
-            }
-          },
-          {
-            "id": "e5036da18307573c",
+            "id": "94c5ceb136bc790d",
             "type": "leaf",
             "state": {
               "type": "bases",
@@ -45,31 +21,31 @@
             }
           },
           {
-            "id": "ef27714c519a7b6c",
+            "id": "4583eef64ea320af",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BIBLIARIUM/Теория к собеседованиям DWH.md",
+                "file": "Снежинка.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Теория к собеседованиям DWH"
+              "title": "Снежинка"
             }
           },
           {
-            "id": "454f695c672915c8",
+            "id": "459b12129ca08fc7",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "BIBLIARIUM/Теория к собеседованиям DWH.md",
+                "file": "ML/ML.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Теория к собеседованиям DWH"
+              "title": "ML"
             }
           }
         ],
@@ -128,7 +104,8 @@
               "title": "Закладки"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -241,11 +218,12 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 392.23046875
+    "width": 392.23046875,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -269,53 +247,54 @@
       "tasknotes:Создать новую задачу": false
     }
   },
-  "active": "e5036da18307573c",
+  "active": "459b12129ca08fc7",
   "lastOpenFiles": [
     "BIBLIARIUM/IT.md",
-    "BIBLIARIUM/Теория к собеседованиям DWH.md",
+    "BIBLIARIUM/Message Brockers.md",
+    "BIBLIARIUM/Алгоритмы и структуры данных.md",
+    "BIBLIARIUM/Computer Science.md",
     "Вопросы к собеседованиям.md",
-    "BIBLIARIUM/Python.md",
+    "Python Backend.md",
     "BIBLIARIUM/Data Engineer.md",
-    "BIBLIARIUM/Вопросы к собеседованиям Python.md",
-    "Без названия.md",
+    "Data Analist.md",
     "BIBLIARIUM/DWH.md",
-    "BIBLIARIUM/SQL.md",
-    "BIBLIARIUM/Архитектура DWH хранилища.md",
-    "Собеседование Python.md",
-    "Функция потерь.md",
-    "TaskNotes/Start Here.md",
+    "ML/ML.md",
+    "BIBLIARIUM/Git.md",
+    "BIBLIARIUM/Команды Git.md",
+    "BIBLIARIUM/Ресурсы Git.md",
+    "Снежинка.md",
+    "Базы данных.md",
+    "Языки программирования.md",
     "TaskNotes/Views/kanban-default.base",
-    "Без названия 8.canvas",
+    "BIBLIARIUM/SQL.md",
+    "BIBLIARIUM/Java.md",
+    "BIBLIARIUM/Математика.md",
+    "Модели данных.md",
+    "BIBLIARIUM/Архитектура DWH хранилища.md",
+    "BIBLIARIUM/ETL.md",
+    "BIBLIARIUM/Docker.md",
+    "Сети в Docker.md",
+    "BIBLIARIUM/Введение Docker.md",
+    "BIBLIARIUM/Термины Docker.md",
+    "TaskNotes/Views/Мои задачи.base",
+    "Без названия 10.canvas",
+    "Без названия 1.base",
+    "TaskNotes/Views/mini-calendar-default.base",
+    "TaskNotes/Views/tasks-default.base",
+    "TaskNotes/Views/agenda-default.base",
     "TaskNotes/Views/calendar-default.base",
-    "Excalidraw/Drawing 2026-10-20 20.33.36.excalidraw.md",
+    "Без названия 9.canvas",
+    "Без названия 8.canvas",
     "Без названия 7.canvas",
     "Без названия.base",
-    "TaskNotes/Views/mini-calendar-default.base",
-    "TaskNotes/Tasks/Встреча по инцидентам RSHB.md",
     "TaskNotes/Tasks",
     "TaskNotes/Views/relationships.base",
-    "TaskNotes/Views/pomodoro-stats.base",
-    "TaskNotes/Views/agenda-default.base",
-    "TaskNotes/Views/tasks-default.base",
-    "TaskNotes/Views",
-    "ML/ML.md",
-    "Регрессия.md",
-    "2026-10-11.md",
     "Без названия 6.canvas",
     "Без названия 5.canvas",
-    "ML Pipeline.md",
     "ml pipeline image.jpeg",
-    "BIBLIARIUM/344 leetcode.md",
-    "BIBLIARIUM/Алгоритмы.md",
-    "BIBLIARIUM/Алгоритмы и структуры данных.md",
-    "BIBLIARIUM/Введение в микросервисы.md",
-    "BIBLIARIUM/Docker.md",
-    "Excalidraw/Drawing 2026-06-27 19.22.06.excalidraw.md",
-    "Excalidraw/Drawing 2026-08-25 22.00.42.excalidraw.md",
     "Без названия 3.canvas",
     "Без названия 4.canvas",
     "Без названия 2.canvas",
-    "Без названия 1.canvas",
-    "Без названия.canvas"
+    "Без названия 1.canvas"
   ]
 }

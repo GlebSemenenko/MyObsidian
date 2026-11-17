@@ -72,7 +72,7 @@ Use this when you want a larger calendar for scheduled work, due dates, timebloc
 
 ### Kanban
 
-![[TaskNotes/Views/kanban-default.base]]
+![[Мои задачи.base]]
 
 Use this when you want to move work through statuses like open, in progress, and done.
 
