@@ -21,6 +21,7 @@
     "defaultContexts": "",
     "defaultTags": "",
     "defaultProjects": "",
+    "defaultProjectsOnlyWhenEmpty": false,
     "useParentNoteForTaskCreation": false,
     "useParentNoteAsProject": false,
     "useParentHeaderAsProject": false,
@@ -42,6 +43,7 @@
     "defaultView": "dayGridMonth",
     "customDayCount": 3,
     "slotDuration": "00:30:00",
+    "slotHeight": 24,
     "slotMinTime": "00:00:00",
     "slotMaxTime": "24:00:00",
     "scrollTime": "08:00:00",
@@ -51,11 +53,8 @@
     "locale": "",
     "defaultShowScheduled": true,
     "defaultShowDue": true,
-    "defaultShowDueWhenScheduled": true,
-    "defaultShowScheduledToDueSpan": false,
     "defaultShowTimeEntries": false,
     "defaultShowRecurring": true,
-    "defaultShowICSEvents": true,
     "enableTimeblocking": false,
     "defaultShowTimeblocks": true,
     "defaultTimeblockColor": "#6366f1",
@@ -65,6 +64,9 @@
     "weekNumbers": false,
     "showTodayHighlight": true,
     "eventMinHeight": 15,
+    "defaultShowDueWhenScheduled": true,
+    "defaultShowScheduledToDueSpan": false,
+    "defaultShowICSEvents": true,
     "slotEventOverlap": true,
     "eventMaxStack": null,
     "dayMaxEvents": true,
@@ -141,6 +143,7 @@
   "disableNoteIndexing": false,
   "suggestionDebounceMs": 0,
   "fieldMapping": {
+    "id": "id",
     "title": "title",
     "status": "status",
     "priority": "priority",
@@ -149,12 +152,14 @@
     "contexts": "contexts",
     "projects": "projects",
     "attachments": "attachments",
+    "assignees": "assignees",
     "timeEstimate": "timeEstimate",
     "completedDate": "completedDate",
     "dateCreated": "dateCreated",
     "dateModified": "dateModified",
     "recurrence": "recurrence",
     "recurrenceAnchor": "recurrence_anchor",
+    "recurrenceOriginalDate": "recurrence_original_date",
     "recurrenceParent": "recurrence_parent",
     "occurrenceDate": "occurrence_date",
     "occurrenceMaterialization": "occurrence_materialization",
@@ -293,7 +298,6 @@
   "notificationSoundVolume": 50,
   "enableAPI": false,
   "apiPort": 8080,
-  "apiAuthToken": "",
   "enableMCP": false,
   "webhooks": [],
   "userFields": [],
@@ -390,6 +394,16 @@
         "visibleInEdit": true,
         "order": 1,
         "enabled": true
+      },
+      {
+        "id": "attachments",
+        "fieldType": "organization",
+        "group": "organization",
+        "displayName": "Attachments",
+        "visibleInCreation": true,
+        "visibleInEdit": true,
+        "order": 2,
+        "enabled": true
       }
     ],
     "groups": [
@@ -458,8 +472,8 @@
     "open-tasks-view": "TaskNotes/Views/tasks-default.base",
     "open-advanced-calendar-view": "TaskNotes/Views/calendar-default.base",
     "open-agenda-view": "TaskNotes/Views/agenda-default.base",
-    "pomodoro-stats-base": "TaskNotes/Views/pomodoro-stats.base",
-    "relationships": "TaskNotes/Views/relationships.base"
+    "relationships": "TaskNotes/Views/relationships.base",
+    "pomodoro-stats-base": "TaskNotes/Views/pomodoro-stats.base"
   },
   "maintainDueDateOffsetInRecurring": false,
   "resetCheckboxesOnRecurrence": false,
@@ -480,15 +494,763 @@
     "syncOnTaskDelete": true,
     "eventTitleTemplate": "{{title}}",
     "includeDescription": true,
-    "eventColorId": null,
     "syncTrigger": "scheduled",
     "createAsAllDay": true,
     "showAllDayAsFree": false,
     "defaultEventDuration": 60,
     "includeObsidianLink": true,
-    "defaultReminderMinutes": null
+    "defaultReminderMinutes": null,
+    "syncTimeblocks": false,
+    "timeblockTargetCalendarId": "",
+    "timeblockEventTitleTemplate": "{{title}}",
+    "eventColorId": null
   },
   "enableDebugLogging": false,
-  "lastSeenVersion": "4.13.8",
-  "lastNotifiedReleaseVersion": "4.18.4"
+  "pomodoroState": {
+    "isRunning": false,
+    "timeRemaining": 1500,
+    "nextSessionType": "work"
+  },
+  "lastPomodoroDate": "2026-12-06",
+  "pomodoroHistory": [
+    {
+      "id": "1795548881869",
+      "startTime": "2026-11-24T22:34:41.868+03:00",
+      "endTime": "2026-11-24T22:59:41.868+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-24T22:34:41.868+03:00",
+          "endTime": "2026-11-24T22:59:41.868+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795550383158",
+      "startTime": "2026-11-24T22:59:43.158+03:00",
+      "endTime": "2026-11-24T23:00:10.946+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-24T22:59:43.158+03:00",
+          "endTime": "2026-11-24T23:00:10.946+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795550412479",
+      "startTime": "2026-11-24T23:00:12.479+03:00",
+      "endTime": "2026-11-24T23:25:12.479+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/Подготовка к экзамену во вторник.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-24T23:00:12.479+03:00",
+          "endTime": "2026-11-24T23:25:12.479+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795551913594",
+      "startTime": "2026-11-24T23:25:13.594+03:00",
+      "endTime": "2026-11-24T23:25:15.921+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-24T23:25:13.594+03:00",
+          "endTime": "2026-11-24T23:25:15.921+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795553581731",
+      "startTime": "2026-11-24T23:53:01.731+03:00",
+      "endTime": "2026-11-25T00:18:01.731+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/661 объект sibelsuz.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-24T23:53:01.731+03:00",
+          "endTime": "2026-11-25T00:18:01.731+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795555082982",
+      "startTime": "2026-11-25T00:18:02.982+03:00",
+      "endTime": "2026-11-25T00:23:02.982+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T00:18:02.982+03:00",
+          "endTime": "2026-11-25T00:23:02.982+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795556225772",
+      "startTime": "2026-11-25T00:37:05.772+03:00",
+      "endTime": "2026-11-25T01:02:05.772+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/661 объект sibelsuz.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T00:37:05.772+03:00",
+          "endTime": "2026-11-25T01:02:05.772+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795557726957",
+      "startTime": "2026-11-25T01:02:06.957+03:00",
+      "endTime": "2026-11-25T01:02:11.078+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T01:02:06.957+03:00",
+          "endTime": "2026-11-25T01:02:11.078+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795557732078",
+      "startTime": "2026-11-25T01:02:12.078+03:00",
+      "endTime": "2026-11-25T01:27:12.078+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/661 объект sibelsuz.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T01:02:12.078+03:00",
+          "endTime": "2026-11-25T01:27:12.078+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795559233337",
+      "startTime": "2026-11-25T01:27:13.337+03:00",
+      "endTime": "2026-11-25T01:27:19.238+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T01:27:13.337+03:00",
+          "endTime": "2026-11-25T01:27:19.238+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795559241159",
+      "startTime": "2026-11-25T01:27:21.159+03:00",
+      "endTime": "2026-11-25T01:52:21.159+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/661 объект sibelsuz.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T01:27:21.159+03:00",
+          "endTime": "2026-11-25T01:52:21.159+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795560742333",
+      "startTime": "2026-11-25T01:52:22.333+03:00",
+      "endTime": "2026-11-25T01:57:22.333+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T01:52:22.333+03:00",
+          "endTime": "2026-11-25T01:57:22.333+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795591227845",
+      "startTime": "2026-11-25T10:20:27.845+03:00",
+      "endTime": "2026-11-25T11:00:27.845+03:00",
+      "plannedDuration": 40,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/661 объект sibelsuz.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T10:20:27.845+03:00",
+          "endTime": "2026-11-25T11:00:27.845+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795593629107",
+      "startTime": "2026-11-25T11:00:29.107+03:00",
+      "endTime": "2026-11-25T11:00:46.052+03:00",
+      "plannedDuration": 15,
+      "type": "long-break",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T11:00:29.107+03:00",
+          "endTime": "2026-11-25T11:00:46.052+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795593653668",
+      "startTime": "2026-11-25T11:00:53.668+03:00",
+      "endTime": "2026-11-25T11:15:53.668+03:00",
+      "plannedDuration": 15,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/661 объект sibelsuz.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T11:00:53.668+03:00",
+          "endTime": "2026-11-25T11:15:53.668+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795594554845",
+      "startTime": "2026-11-25T11:15:54.845+03:00",
+      "endTime": "2026-11-25T11:20:54.845+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T11:15:54.845+03:00",
+          "endTime": "2026-11-25T11:20:54.845+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795595460364",
+      "startTime": "2026-11-25T11:31:00.364+03:00",
+      "endTime": "2026-11-25T11:56:00.364+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/661 объект sibelsuz.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T11:31:00.364+03:00",
+          "endTime": "2026-11-25T11:56:00.364+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795596961570",
+      "startTime": "2026-11-25T11:56:01.570+03:00",
+      "endTime": "2026-11-25T11:56:14.468+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T11:56:01.570+03:00",
+          "endTime": "2026-11-25T11:56:14.468+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795636155322",
+      "startTime": "2026-11-25T22:49:15.322+03:00",
+      "endTime": "2026-11-25T23:48:15.322+03:00",
+      "plannedDuration": 59,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/661 объект sibelsuz.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T22:49:15.322+03:00",
+          "endTime": "2026-11-25T23:48:15.322+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795639696784",
+      "startTime": "2026-11-25T23:48:16.784+03:00",
+      "endTime": "2026-11-25T23:53:16.784+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-25T23:48:16.784+03:00",
+          "endTime": "2026-11-25T23:53:16.784+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795685319276",
+      "startTime": "2026-11-26T12:28:39.276+03:00",
+      "endTime": "2026-11-26T13:28:39.276+03:00",
+      "plannedDuration": 60,
+      "type": "work",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-26T12:28:39.276+03:00",
+          "endTime": "2026-11-26T13:28:39.276+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795688920887",
+      "startTime": "2026-11-26T13:28:40.887+03:00",
+      "endTime": "2026-11-26T13:33:40.887+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-26T13:28:40.887+03:00",
+          "endTime": "2026-11-26T13:33:40.887+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795689226603",
+      "startTime": "2026-11-26T13:33:46.603+03:00",
+      "endTime": "2026-11-26T13:58:46.603+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-26T13:33:46.603+03:00",
+          "endTime": "2026-11-26T13:58:46.603+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795690727898",
+      "startTime": "2026-11-26T13:58:47.898+03:00",
+      "endTime": "2026-11-26T14:03:47.898+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-26T13:58:47.898+03:00",
+          "endTime": "2026-11-26T14:03:47.898+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795719900262",
+      "startTime": "2026-11-26T22:05:00.262+03:00",
+      "endTime": "2026-11-26T22:45:00.262+03:00",
+      "plannedDuration": 40,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/Курс Python Backend.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-26T22:05:00.262+03:00",
+          "endTime": "2026-11-26T22:45:00.262+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795722301543",
+      "startTime": "2026-11-26T22:45:01.543+03:00",
+      "endTime": "2026-11-26T22:45:17.422+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-26T22:45:01.543+03:00",
+          "endTime": "2026-11-26T22:45:17.422+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795722319249",
+      "startTime": "2026-11-26T22:45:19.249+03:00",
+      "endTime": "2026-11-26T23:10:19.249+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/Курс Python Backend.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-26T22:45:19.249+03:00",
+          "endTime": "2026-11-26T23:10:19.249+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795723820446",
+      "startTime": "2026-11-26T23:10:20.446+03:00",
+      "endTime": "2026-11-26T23:25:20.446+03:00",
+      "plannedDuration": 15,
+      "type": "long-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-26T23:10:20.446+03:00",
+          "endTime": "2026-11-26T23:25:20.446+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795724733925",
+      "startTime": "2026-11-26T23:25:33.925+03:00",
+      "endTime": "2026-11-26T23:50:33.925+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/Курс Python Backend.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-26T23:25:33.925+03:00",
+          "endTime": "2026-11-26T23:50:33.925+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795726235097",
+      "startTime": "2026-11-26T23:50:35.097+03:00",
+      "endTime": "2026-11-26T23:50:39.312+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-26T23:50:35.097+03:00",
+          "endTime": "2026-11-26T23:50:39.312+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795726240338",
+      "startTime": "2026-11-26T23:50:40.338+03:00",
+      "endTime": "2026-11-27T00:04:34.037+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/Курс Python Backend.md",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-26T23:50:40.338+03:00",
+          "endTime": "2026-11-27T00:04:34.037+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795766810197",
+      "startTime": "2026-11-27T11:06:50.197+03:00",
+      "endTime": "2026-11-27T11:36:50.197+03:00",
+      "plannedDuration": 30,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/Работа по заявкам.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-27T11:06:50.197+03:00",
+          "endTime": "2026-11-27T11:36:50.197+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795768611383",
+      "startTime": "2026-11-27T11:36:51.383+03:00",
+      "endTime": "2026-11-27T11:36:54.652+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-27T11:36:51.383+03:00",
+          "endTime": "2026-11-27T11:36:54.652+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795768615384",
+      "startTime": "2026-11-27T11:36:55.384+03:00",
+      "endTime": "2026-11-27T12:01:55.384+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/Работа по заявкам.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-27T11:36:55.384+03:00",
+          "endTime": "2026-11-27T12:01:55.384+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795770116561",
+      "startTime": "2026-11-27T12:01:56.560+03:00",
+      "endTime": "2026-11-27T12:06:56.560+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-27T12:01:56.560+03:00",
+          "endTime": "2026-11-27T12:06:56.560+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795788168715",
+      "startTime": "2026-11-27T17:02:48.715+03:00",
+      "endTime": "2026-11-27T17:27:48.715+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/Работа по заявкам.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-27T17:02:48.715+03:00",
+          "endTime": "2026-11-27T17:27:48.715+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795789669920",
+      "startTime": "2026-11-27T17:27:49.920+03:00",
+      "endTime": "2026-11-27T17:27:53.210+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-27T17:27:49.920+03:00",
+          "endTime": "2026-11-27T17:27:53.210+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795789678326",
+      "startTime": "2026-11-27T17:27:58.326+03:00",
+      "endTime": "2026-11-27T17:42:58.326+03:00",
+      "plannedDuration": 15,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/Работа по заявкам.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-27T17:27:58.326+03:00",
+          "endTime": "2026-11-27T17:42:58.326+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795790579445",
+      "startTime": "2026-11-27T17:42:59.445+03:00",
+      "endTime": "2026-11-27T17:57:59.445+03:00",
+      "plannedDuration": 15,
+      "type": "long-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-27T17:42:59.445+03:00",
+          "endTime": "2026-11-27T17:57:59.445+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795960826239",
+      "startTime": "2026-11-29T17:00:26.239+03:00",
+      "endTime": "2026-11-29T17:45:26.239+03:00",
+      "plannedDuration": 45,
+      "type": "work",
+      "taskPath": "TaskNotes/Tasks/Курс Python Backend.md",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-29T17:00:26.239+03:00",
+          "endTime": "2026-11-29T17:45:26.239+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1795963527685",
+      "startTime": "2026-11-29T17:45:27.684+03:00",
+      "endTime": "2026-11-29T17:50:27.684+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-29T17:45:27.684+03:00",
+          "endTime": "2026-11-29T17:50:27.684+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1796053411313",
+      "startTime": "2026-11-30T18:43:31.313+03:00",
+      "endTime": "2026-11-30T19:08:31.313+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-30T18:43:31.313+03:00",
+          "endTime": "2026-11-30T19:08:31.313+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1796054912484",
+      "startTime": "2026-11-30T19:08:32.484+03:00",
+      "endTime": "2026-11-30T19:08:47.250+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-11-30T19:08:32.484+03:00",
+          "endTime": "2026-11-30T19:08:47.250+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1796312369293",
+      "startTime": "2026-12-03T18:39:29.292+03:00",
+      "endTime": "2026-12-03T19:38:29.292+03:00",
+      "plannedDuration": 59,
+      "type": "work",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-03T18:39:29.292+03:00",
+          "endTime": "2026-12-03T19:38:29.292+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1796315910680",
+      "startTime": "2026-12-03T19:38:30.680+03:00",
+      "endTime": "2026-12-03T19:43:30.680+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-03T19:38:30.680+03:00",
+          "endTime": "2026-12-03T19:43:30.680+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1796317698757",
+      "startTime": "2026-12-03T20:08:18.757+03:00",
+      "endTime": "2026-12-03T20:33:18.757+03:00",
+      "plannedDuration": 25,
+      "type": "work",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-03T20:08:18.757+03:00",
+          "endTime": "2026-12-03T20:33:18.757+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1796319199920",
+      "startTime": "2026-12-03T20:33:19.920+03:00",
+      "endTime": "2026-12-03T20:38:19.920+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-03T20:33:19.920+03:00",
+          "endTime": "2026-12-03T20:38:19.920+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1796667354251",
+      "startTime": "2026-12-07T21:15:54.251+03:00",
+      "endTime": "2026-12-07T22:05:54.251+03:00",
+      "plannedDuration": 50,
+      "type": "work",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-07T21:15:54.251+03:00",
+          "endTime": "2026-12-07T22:05:54.251+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1796670355471",
+      "startTime": "2026-12-07T22:05:55.471+03:00",
+      "endTime": "2026-12-07T22:05:59.430+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": false,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-07T22:05:55.471+03:00",
+          "endTime": "2026-12-07T22:05:59.430+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1796670364750",
+      "startTime": "2026-12-07T22:06:04.750+03:00",
+      "endTime": "2026-12-07T23:01:04.750+03:00",
+      "plannedDuration": 55,
+      "type": "work",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-07T22:06:04.750+03:00",
+          "endTime": "2026-12-07T23:01:04.750+03:00"
+        }
+      ]
+    },
+    {
+      "id": "1796673665925",
+      "startTime": "2026-12-07T23:01:05.925+03:00",
+      "endTime": "2026-12-07T23:06:05.925+03:00",
+      "plannedDuration": 5,
+      "type": "short-break",
+      "completed": true,
+      "activePeriods": [
+        {
+          "startTime": "2026-12-07T23:01:05.925+03:00",
+          "endTime": "2026-12-07T23:06:05.925+03:00"
+        }
+      ]
+    }
+  ],
+  "vaultTimeZone": "",
+  "dateDisplayFormat": "default",
+  "nlpEnterToSubmit": false,
+  "wrapTaskCardProperties": true,
+  "wrapInlineTaskProperties": false,
+  "hideMdbaseFolders": true,
+  "resetRecurringStatusAfterOccurrence": false
 }

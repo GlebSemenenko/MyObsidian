@@ -8,48 +8,85 @@
         "type": "tabs",
         "children": [
           {
-            "id": "94c5ceb136bc790d",
-            "type": "leaf",
-            "state": {
-              "type": "bases",
-              "state": {
-                "file": "TaskNotes/Views/kanban-default.base",
-                "viewName": "Kanban Board"
-              },
-              "icon": "tasknotes-simple",
-              "title": "kanban-default"
-            }
-          },
-          {
-            "id": "4583eef64ea320af",
+            "id": "4a983709b53ee2be",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Снежинка.md",
+                "file": "Сумма и произведение.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Снежинка"
+              "title": "Сумма и произведение"
             }
           },
           {
-            "id": "459b12129ca08fc7",
+            "id": "f65b1a4917767b87",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ML/ML.md",
+                "file": "Линейная регрессия.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ML"
+              "title": "Линейная регрессия"
+            }
+          },
+          {
+            "id": "9f48269a0edba07b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Линейная регрессия.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Линейная регрессия"
+            }
+          },
+          {
+            "id": "6c253942ee71d7d7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Машинное обучение Проектирование систем от идеи до реализации Валерий Бабушкин глава 1.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Машинное обучение Проектирование систем от идеи до реализации Валерий Бабушкин глава 1"
+            }
+          },
+          {
+            "id": "4999221af7299051",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -104,8 +141,7 @@
               "title": "Закладки"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -198,7 +234,7 @@
             }
           },
           {
-            "id": "5e63016293aa0bde",
+            "id": "4d8389a4ef1d00e4",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -206,24 +242,13 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
-          },
-          {
-            "id": "27abcd8cfb02d7ec",
-            "type": "leaf",
-            "state": {
-              "type": "copilot-agent-chat-view",
-              "state": {},
-              "icon": "copilot-agent",
-              "title": "Copilot Agent"
-            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 392.23046875,
-    "collapsed": true
+    "width": 392.23046875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -241,48 +266,50 @@
       "tasknotes:Открыть представление календаря": false,
       "tasknotes:Открыть представление задач": false,
       "tasknotes:Открыть представление планов": false,
-      "tasknotes:Открыть доску канбан": false,
       "tasknotes:Открыть таймер помодоро": false,
-      "tasknotes:Открыть статистику помодоро": false,
-      "tasknotes:Создать новую задачу": false
+      "tasknotes:Создать новую задачу": false,
+      "tasknotes:Открыть доску Канбан": false
     }
   },
-  "active": "459b12129ca08fc7",
+  "active": "4999221af7299051",
   "lastOpenFiles": [
-    "BIBLIARIUM/IT.md",
-    "BIBLIARIUM/Message Brockers.md",
-    "BIBLIARIUM/Алгоритмы и структуры данных.md",
-    "BIBLIARIUM/Computer Science.md",
-    "Вопросы к собеседованиям.md",
-    "Python Backend.md",
-    "BIBLIARIUM/Data Engineer.md",
-    "Data Analist.md",
-    "BIBLIARIUM/DWH.md",
-    "ML/ML.md",
-    "BIBLIARIUM/Git.md",
-    "BIBLIARIUM/Команды Git.md",
-    "BIBLIARIUM/Ресурсы Git.md",
-    "Снежинка.md",
-    "Базы данных.md",
-    "Языки программирования.md",
     "TaskNotes/Views/kanban-default.base",
-    "BIBLIARIUM/SQL.md",
-    "BIBLIARIUM/Java.md",
+    "TaskNotes/Views/calendar-default.base",
+    "TaskNotes/Views/agenda-default.base",
+    "Линейная регрессия.md",
+    "Сумма и произведение.md",
+    "Машинное обучение Проектирование систем от идеи до реализации Валерий Бабушкин глава 1.md",
+    "BIBLIARIUM/Excalidraw/Drawing 2026-02-01 10.45.58.excalidraw.md",
+    "Машинное обучение Проектирование систем от идеи до реализации Валерий Бабушкин.md",
+    "Книги IT.md",
+    "BIBLIARIUM/IT.md",
+    "ML/ML.md",
+    "Функция потерь.md",
+    "Виды задач машинного обучения.md",
+    "Логистическая регрессия.md",
+    "BIBLIARIUM/Математический анализ.md",
+    "BIBLIARIUM/Понятие множества, операции над множествами.md",
     "BIBLIARIUM/Математика.md",
-    "Модели данных.md",
-    "BIBLIARIUM/Архитектура DWH хранилища.md",
-    "BIBLIARIUM/ETL.md",
-    "BIBLIARIUM/Docker.md",
-    "Сети в Docker.md",
-    "BIBLIARIUM/Введение Docker.md",
-    "BIBLIARIUM/Термины Docker.md",
+    "BIBLIARIUM/Git.md",
+    "BIBLIARIUM/Computer Science.md",
+    "BIBLIARIUM/Сети.md",
+    "Модель OSI.md",
+    "BIBLIARIUM/Message Brockers.md",
+    "BIBLIARIUM/Паттерны программирования.md",
+    "Языки программирования.md",
+    "BIBLIARIUM/DB.md",
+    "BIBLIARIUM/Postgres.md",
+    "BIBLIARIUM/Индексы.md",
+    "BIBLIARIUM/Ресурсы.md",
+    "TaskNotes/Views/mini-calendar-default.base",
+    "TaskNotes/Views/tasks-default.base",
+    "Без названия 12.canvas",
+    "snow-schema.png",
+    "star-sheme.svg",
+    "Без названия 11.canvas",
     "TaskNotes/Views/Мои задачи.base",
     "Без названия 10.canvas",
     "Без названия 1.base",
-    "TaskNotes/Views/mini-calendar-default.base",
-    "TaskNotes/Views/tasks-default.base",
-    "TaskNotes/Views/agenda-default.base",
-    "TaskNotes/Views/calendar-default.base",
     "Без названия 9.canvas",
     "Без названия 8.canvas",
     "Без названия 7.canvas",
@@ -293,8 +320,6 @@
     "Без названия 5.canvas",
     "ml pipeline image.jpeg",
     "Без названия 3.canvas",
-    "Без названия 4.canvas",
-    "Без названия 2.canvas",
-    "Без названия 1.canvas"
+    "Без названия 4.canvas"
   ]
 }

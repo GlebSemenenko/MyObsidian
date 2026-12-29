@@ -1,2 +1,2 @@
-1. [[Kafka]],
+1. [[Kafka]]
 2. [[Rabit MQ]]

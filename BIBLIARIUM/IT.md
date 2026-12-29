@@ -2,10 +2,12 @@
 ### Мои специальности
 
 1. [[ML]]
-2. [[Data Engineer]] + [[Data Analist]] 
+2. [[AI Engineer]]
 3. [[Python Backend]]
+4. [[Data Engineer]] + [[Data Analist]] 
 
 [[Вопросы к собеседованиям]]
+[[Теория к собеседованиям DWH]]
 
 ---
 ### Мой Стек
@@ -13,23 +15,23 @@
 1. [[Computer Science]]
 2. [[Математика]]
 3. [[Языки программирования]]
-4. [[Базы данных]]
-5. [[Алгоритмы и структуры данных]]
-6. [[Паттерны программирования]]
-7. [[Message Brockers]] 
-8. [[Docker]]
-9. [[K8]]
-10. [[Git]] / [[Gitlab]]
-11. [[DB]] ([[Postgres]],[[Grenplum]],[[ClickHouse]])
-12. [[Кэширование]] ([[Redis]])
-13. [[System Design]]
-14. [[Логирование]] и [[Мониторинг]] ([[Prometheus]],[[Grafana]],[[Zabbix]])
-15. [[ETL]] ([[Airflow]])
+4. [[Алгоритмы и структуры данных]]
+5. [[Паттерны программирования]]
+6. [[Message Brockers]] 
+7. [[Docker]]
+8. [[K8]]
+9. [[Git]] / [[Gitlab]]
+10. [[DB]] ([[Postgres]],[[Grenplum]],[[ClickHouse]])
+11. [[Кэширование]] ([[Redis]])
+12. [[System Design]]
+13. [[Логирование]] и [[Мониторинг]] ([[Prometheus]],[[Grafana]],[[Zabbix]])
+14. [[ETL]] ([[Airflow]])
 
 ---
 
 1. [[Ресурсы]]
 2. [[Темы для повторения]]
+3. [[Книги IT]]
 
 
 

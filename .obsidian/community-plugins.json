@@ -1,7 +1,6 @@
 [
   "obsidian-excalidraw-plugin",
-  "obsidian-git",
-  "copilot",
   "tasknotes",
-  "execute-code"
+  "execute-code",
+  "obsidian-git"
 ]

@@ -67,3 +67,4 @@ views:
     config:
       columnWidth: 280
       hideEmptyColumns: false
+    collapsedColumns: "{}"

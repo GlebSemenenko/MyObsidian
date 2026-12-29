@@ -1,5 +1,7 @@
 {
   "cssTheme": "Minimal",
   "accentColor": "#4937cd",
-  "theme": "obsidian"
+  "theme": "obsidian",
+  "showRibbon": true,
+  "translucency": false
 }

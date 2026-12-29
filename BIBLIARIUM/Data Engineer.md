@@ -1,6 +1,6 @@
 1. [[SQL]]
-2. [[DWH]] + [[System Design]]
-3. [[Python]] + [[Airflow]] + [[Алгоритмы и структуры данных]] 
+2. [[DWH]] 
+3. [[Python]] + [[Airflow]] 
 4. [[Greenplum]]
 5. [[Kafka]]
 6. [[Iceberg]]
